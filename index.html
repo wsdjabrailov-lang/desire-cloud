@@ -1,0 +1,157 @@
+
+
+<!DOCTYPE html>
+
+<html lang="ru">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Desire Cloud</title>
+
+<style>
+
+*{box-sizing:border-box}
+
+body{
+
+margin:0;
+
+background:#090d18;
+
+color:white;
+
+font-family:Arial,sans-serif;
+
+min-height:100vh;
+
+padding:25px 16px;
+
+}
+
+main{max-width:480px;margin:auto}
+
+h1{color:#a78bfa;font-size:30px}
+
+.card{
+
+background:#171e31;
+
+border:1px solid #29334c;
+
+border-radius:20px;
+
+padding:22px;
+
+margin-top:20px;
+
+}
+
+button{
+
+width:100%;
+
+padding:16px;
+
+border:0;
+
+border-radius:13px;
+
+background:#8057ed;
+
+color:white;
+
+font-size:17px;
+
+font-weight:bold;
+
+}
+
+p{color:#bdc6da;line-height:1.6}
+
+.status{color:#fbbf24}
+
+.small{font-size:12px;color:#8995ae}
+
+</style>
+
+</head>
+
+<body>
+
+<main>
+
+<h1>DESIRE CLOUD ☁️</h1>
+
+<p>Твоя личная игровая площадка.</p>
+
+<div class="card">
+
+<h2>🎮 Path of Desire</h2>
+
+<p>Облачный игровой сервер</p>
+
+<p class="status" id="status">
+
+Сервер не подключён
+
+</p>
+
+<button onclick="startGame()">
+
+ЗАПУСТИТЬ ИГРУ
+
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>Моё устройство</h3>
+
+<p>iPhone 16 Pro</p>
+
+<p>Режим: Cloud Gaming</p>
+
+<p>Стоимость: 0 €</p>
+
+</div>
+
+<div class="card">
+
+<h3>Состояние сервера</h3>
+
+<p id="server">Ожидание подключения Android</p>
+
+<p class="small">
+
+DESIRE CLOUD • VERSION 1.0
+
+</p>
+
+</div>
+
+</main>
+
+<script>
+
+function startGame(){
+
+document.getElementById("status").textContent=
+
+"Ищем подключение к игровому серверу...";
+
+document.getElementById("server").textContent=
+
+"Android-сервер пока не настроен";
+
+}
+
+</script>
+
+</body>
+
+</html>
